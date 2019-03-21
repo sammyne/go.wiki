@@ -1,3 +1,3 @@
 # `Runtime`
 
-- [Channel](Channel.md)
+- [Channel](https://github.com/sammyne/go/wiki/Channel)
